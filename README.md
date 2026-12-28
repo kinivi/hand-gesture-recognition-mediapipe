@@ -31,9 +31,9 @@ The following options can be specified when running the demo.
 * --height<br>Height at the time of camera capture (Default：540)
 * --use_static_image_mode<br>Whether to use static_image_mode option for MediaPipe inference (Default：Unspecified)
 * --min_detection_confidence<br>
-Detection confidence threshold (Default：0.5)
+Detection confidence threshold (Default：0.7)
 * --min_tracking_confidence<br>
-Tracking confidence threshold (Default：0.5)
+Tracking confidence threshold as a decimal, e.g. `--min_tracking_confidence 0.6` (Default：0.5)
 
 # Directory
 <pre>
